@@ -3,7 +3,7 @@
   "services": {
     "backend": {
       "root": ".",
-      "entrypoint": "Dockerfile.vercel",
+      "entrypoint": "Dockerfile",
       "runtime": "container"
     }
   },
