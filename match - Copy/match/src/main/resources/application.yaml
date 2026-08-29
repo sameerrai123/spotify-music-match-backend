@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: match
+
+  data:
+    mongodb:
+      uri: ${SPRING_DATA_MONGODB_URI:mongodb+srv://sameerkumarrai2007_db_user:YdREnGOKxSqCqAhn@cluster0.z846cir.mongodb.net/Spotifymatch}
+
+server:
+  port: ${PORT:8085}
+
+jwt:
+  secret: ${JWT_SECRET:ThisIsMyVerySecretKeyForSpotifyMusicMatchApplication2026SuperSecret}
+  expiration: ${JWT_EXPIRATION:86400000}
+
+spotify:
+  client-id: ${SPOTIFY_CLIENT_ID:YOUR_CLIENT_ID}
+  client-secret: ${SPOTIFY_CLIENT_SECRET:YOUR_CLIENT_SECRET}
+  redirect-uri: ${SPOTIFY_REDIRECT_URI:http://localhost:8085/spotify/callback}
